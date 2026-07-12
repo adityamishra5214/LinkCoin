@@ -181,10 +181,3 @@ REDIS_URL=
 WEB_SEARCH_API_KEY=
 ```
 
----
-
-## 9. Open Questions to Resolve Before Building
-
-- Which embedding model — local (Ollama, free, matches Atena) vs hosted (better quality, costs money)?
-- Web search API — which provider (Tavily, Brave Search API, SerpAPI)?
-- Auth — skip for MVP, add JWT later if this becomes multi-user?
